@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173b2d"><meta name="description" content="NOVIX Receitas: ideias gostosas para todos os dias.">
+<title>NOVIX Receitas</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+ <a class="logo" href="#"><span class="logo-mark">N</span><span>NOVIX <b>RECEITAS</b></span></a>
+ <nav><a href="#receitas">Receitas</a><a href="#categorias">Categorias</a><a href="#sobre">Sobre</a></nav>
+ <button id="favOnly" class="favorite-toggle" aria-pressed="false">♡ Favoritos <span id="favCount">0</span></button>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-copy"><span class="eyebrow">COZINHAR PODE SER SIMPLES</span><h1>Uma boa receita<br><em>muda o dia.</em></h1><p>Descubra pratos gostosos, fáceis de preparar e perfeitos para compartilhar.</p>
+ <a class="primary" href="#receitas">Explorar receitas <span>→</span></a></div>
+ <div class="hero-photo"><img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=85" alt="Mesa com ingredientes frescos" onerror="this.style.display='none'"><div class="photo-label">FEITO EM CASA<br><strong>COM CARINHO</strong></div></div>
+</section>
+<section class="search-area"><div><span class="eyebrow">ENCONTRE SUA PRÓXIMA IDEIA</span><h2>O que vamos preparar?</h2></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Busque por receita ou ingrediente..."></label></section>
+<section id="categorias" class="category-section"><div class="section-title"><div><span class="eyebrow">ESCOLHA SEU SABOR</span><h2>Explore por categoria</h2></div></div><div id="categories" class="categories"></div></section>
+<section id="receitas" class="recipes-section"><div class="section-title"><div><span class="eyebrow">IDEIAS PARA HOJE</span><h2 id="listTitle">Receitas para experimentar</h2></div><span class="result-count" id="resultCount"></span></div><div id="recipes" class="recipe-grid"></div></section>
+<section class="tip"><div class="tip-icon">✦</div><div><span class="eyebrow">DICA NOVIX</span><h2>Leia a receita antes de começar.</h2><p>Separe os ingredientes, confira o tempo de preparo e ajuste as quantidades ao número de pessoas.</p></div></section>
+<section id="sobre" class="about"><h2>Feito para quem gosta de comer bem.</h2><p>O NOVIX Receitas reúne ideias para o dia a dia. As receitas são sugestões culinárias; confira os ingredientes, possíveis alergênicos e o ponto de cozimento adequado antes de servir.</p></section>
+</main>
+<footer><a class="logo" href="#"><span class="logo-mark">N</span><span>NOVIX <b>RECEITAS</b></span></a><span>Receitas simples, momentos especiais. © <span id="year"></span></span></footer>
+<div id="modal" class="modal" aria-hidden="true"><div class="modal-backdrop" data-close></div><article class="modal-card"><button class="close" data-close aria-label="Fechar">×</button><div id="modalContent"></div></article></div>
+<script src="app.js"></script>
+</body></html>
